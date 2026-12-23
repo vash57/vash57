@@ -33,7 +33,7 @@ def main() -> None:
     duotone = ImageOps.colorize(gray, black="#040d09", white="#7ef7b4")
 
     buf = io.BytesIO()
-    duotone.save(buf, format="JPEG", quality=85)
+    duotone.save(buf, format="JPG", quality=85)
     b64 = base64.b64encode(buf.getvalue()).decode("ascii")
 
     tag = (
