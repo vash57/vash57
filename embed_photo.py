@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Optional: embed any real photo as a dark emerald-duotone scan inside banner.svg.
+"""Embed any real photo as a dark emerald-duotone scan inside banner.svg.
 
 Usage:
     pip install pillow
@@ -26,18 +26,20 @@ def main() -> None:
     side = min(w, h)
     left = (w - side) // 2
     top = max(0, (h - side) // 4)
-    crop = img.crop((left, top, left + side, top + side)).resize((218, 218), Image.Resampling.LANCZOS)
+    crop = img.crop((left, top, left + side, top + side)).resize(
+        (218, 218), Image.Resampling.LANCZOS
+    )
 
     gray = ImageOps.grayscale(crop)
     gray = ImageEnhance.Contrast(gray).enhance(1.35)
     duotone = ImageOps.colorize(gray, black="#040d09", white="#7ef7b4")
 
     buf = io.BytesIO()
-    duotone.save(buf, format="JPG", quality=85)
+    duotone.save(buf, format="JPEG", quality=85)
     b64 = base64.b64encode(buf.getvalue()).decode("ascii")
 
     tag = (
-        f'<image href="data:image/jpg;base64,{b64}" '
+        f'<image href="data:image/jpeg;base64,{b64}" '
         'x="30" y="58" width="218" height="218" opacity="0.62" '
         'preserveAspectRatio="xMidYMid slice"/>'
     )
@@ -45,7 +47,9 @@ def main() -> None:
     svg = svg_path.read_text(encoding="utf-8")
     marker = "<!-- PHOTO_SLOT -->"
     if marker not in svg:
-        raise ValueError(f"Marker {marker!r} not found in {svg_path} (already embedded?)")
+        raise ValueError(
+            f"Marker {marker!r} not found in {svg_path} (already embedded?)"
+        )
 
     svg_path.write_text(svg.replace(marker, tag, 1), encoding="utf-8")
     print(f"Done. Embedded forensic duotone from {photo_path} into {svg_path}")
