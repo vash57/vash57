@@ -3,7 +3,7 @@
 
 Usage:
     pip install pillow
-    python embed_photo.py your_photo.jpg
+    python embed_photo.py my-photo.jpg
 """
 import base64
 import io
@@ -13,7 +13,7 @@ from PIL import Image, ImageOps, ImageEnhance
 
 
 def main() -> None:
-    photo_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("182549680.jpeg")
+    photo_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("my-photo.jpg")
     svg_path = Path("banner.svg")
 
     if not photo_path.exists():
@@ -37,7 +37,7 @@ def main() -> None:
     b64 = base64.b64encode(buf.getvalue()).decode("ascii")
 
     tag = (
-        f'<image href="data:image/jpeg;base64,{b64}" '
+        f'<image href="data:image/jpg;base64,{b64}" '
         'x="30" y="58" width="218" height="218" opacity="0.62" '
         'preserveAspectRatio="xMidYMid slice"/>'
     )
