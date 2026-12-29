@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 286" width="100%" role="img" aria-label="Three tracks: full stack development, machine learning, and data analytics">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="0.9" fill="#1d2c25"/></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="1" y="1" width="918" height="284" rx="14" fill="#0d1117" stroke="#223029" stroke-width="1.5"/>
+  <rect x="1" y="1" width="918" height="284" rx="14" fill="url(#dots)"/>
+  <line x1="1" y1="38" x2="919" y2="38" stroke="#1b2822"/>
+  <circle cx="24" cy="19" r="4.5" fill="#ff5f56" opacity="0.88"/><circle cx="40" cy="19" r="4.5" fill="#ffbd2e" opacity="0.88"/><circle cx="56" cy="19" r="4.5" fill="#27c93f" opacity="0.88"/>
+  <text x="76" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#7d8590">$ ./capabilities --all</text>
+  <text x="896" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#00e676">3 TRACKS // 1 BUILDER</text>
+  <g transform="translate(22 54)">
+    <rect width="280" height="214" rx="10" fill="#070b0a" fill-opacity="0.75" stroke="#00e676" stroke-opacity="0.28"/>
+    <text x="16" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#00e676"><tspan fill="#7d8590">01</tspan> FULL STACK</text>
+    <text x="16" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8b949e">Java · Spring Boot · React · PHP · MySQL</text>
+    <line x1="16" y1="168" x2="264" y2="168" stroke="#1b2822"/>
+    <text x="16" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#c9d1d9"><tspan fill="#00e676">built ::</tspan> HeritageHub · EcoLearn</text>
+    <text x="52" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#c9d1d9"><tspan fill="#00e676">::</tspan> Java X-Ray Local · HustleCraft</text>
+    <rect x="22" y="78" width="64" height="40" rx="6" fill="#0d1117" stroke="#00e676" stroke-opacity="0.7"/>
+    <text x="54" y="103" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f0f6fc">UI</text>
+    <line x1="86" y1="98" x2="108" y2="98" stroke="#00e676" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+    <rect x="108" y="78" width="64" height="40" rx="6" fill="#0d1117" stroke="#00e676" stroke-opacity="0.7"/>
+    <text x="140" y="103" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f0f6fc">API</text>
+    <line x1="172" y1="98" x2="194" y2="98" stroke="#00e676" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+    <rect x="194" y="78" width="64" height="40" rx="6" fill="#0d1117" stroke="#00e676" stroke-opacity="0.7"/>
+    <text x="226" y="103" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f0f6fc">DB</text>
+    <circle r="4" fill="#69f0ae" filter="url(#glow)"><animateMotion dur="3.2s" repeatCount="indefinite" keyPoints="0;1;1;0;0" keyTimes="0;0.4;0.5;0.9;1" calcMode="linear" path="M54 98 H226"/></circle>
+    <text x="140" y="68" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#7d8590">request → logic → data → response</text>
+    <text x="22" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8b949e">GET /students<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="3.2s" repeatCount="indefinite"/></text>
+    <text x="258" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#00e676">200 OK<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.5;0.95;1" dur="3.2s" repeatCount="indefinite"/></text>
+  </g>
+  <g transform="translate(320 54)">
+    <rect width="280" height="214" rx="10" fill="#070b0a" fill-opacity="0.75" stroke="#00e5ff" stroke-opacity="0.28"/>
+    <text x="16" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#00e5ff"><tspan fill="#7d8590">10</tspan> MACHINE LEARNING</text>
+    <text x="16" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8b949e">TensorFlow · Keras · OpenCV · Ollama</text>
+    <line x1="16" y1="168" x2="264" y2="168" stroke="#1b2822"/>
+    <text x="16" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#c9d1d9"><tspan fill="#00e5ff">built ::</tspan> Deepfake Detector (video + audio)</text>
+    <text x="52" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#c9d1d9"><tspan fill="#00e5ff">::</tspan> PHANTOM · AbeyYaar · LazyFile</text>
+    <line x1="52" y1="76" x2="140" y2="66" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="76" x2="140" y2="92" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="76" x2="140" y2="118" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="76" x2="140" y2="144" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="106" x2="140" y2="66" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="106" x2="140" y2="92" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="106" x2="140" y2="118" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="106" x2="140" y2="144" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="136" x2="140" y2="66" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="136" x2="140" y2="92" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="136" x2="140" y2="118" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="52" y1="136" x2="140" y2="144" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="140" y1="66" x2="228" y2="90" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="140" y1="66" x2="228" y2="122" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="140" y1="92" x2="228" y2="90" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="140" y1="92" x2="228" y2="122" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="140" y1="118" x2="228" y2="90" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="140" y1="118" x2="228" y2="122" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="140" y1="144" x2="228" y2="90" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <line x1="140" y1="144" x2="228" y2="122" stroke="#00e5ff" stroke-opacity="0.2"/>
+    <circle r="2.6" fill="#b2f5ff" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite" path="M52 76 L140 92 L228 90"/></circle>
+    <circle r="2.6" fill="#b2f5ff" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite" path="M52 106 L140 144 L228 122"/></circle>
+    <circle r="2.6" fill="#b2f5ff" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M52 136 L140 66 L228 90"/></circle>
+    <circle r="2.6" fill="#b2f5ff" filter="url(#glow)"><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite" path="M52 106 L140 118 L228 122"/></circle>
+    <circle cx="52" cy="76" r="6" fill="#0d1117" stroke="#00e5ff" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <circle cx="52" cy="106" r="6" fill="#0d1117" stroke="#00e5ff" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="52" cy="136" r="6" fill="#0d1117" stroke="#00e5ff" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="66" r="6" fill="#0d1117" stroke="#00e5ff" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="92" r="6" fill="#0d1117" stroke="#00e5ff" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="118" r="6" fill="#0d1117" stroke="#00e5ff" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="144" r="6" fill="#0d1117" stroke="#00e5ff" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="228" cy="90" r="6" fill="#0d1117" stroke="#00e5ff" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="228" cy="122" r="6" fill="#0d1117" stroke="#00e5ff" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <text x="52" y="160" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#7d8590">input</text>
+    <text x="140" y="160" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#7d8590">learn</text>
+    <text x="228" y="160" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#7d8590">predict</text>
+  </g>
+  <g transform="translate(618 54)">
+    <rect width="280" height="214" rx="10" fill="#070b0a" fill-opacity="0.75" stroke="#ffd54f" stroke-opacity="0.28"/>
+    <text x="16" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#ffd54f"><tspan fill="#7d8590">11</tspan> DATA ANALYTICS</text>
+    <text x="16" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8b949e">Python · Pandas · NumPy · Matplotlib · SQL</text>
+    <line x1="16" y1="168" x2="264" y2="168" stroke="#1b2822"/>
+    <text x="16" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#c9d1d9"><tspan fill="#ffd54f">built ::</tspan> UIDAI Aadhaar trend analysis</text>
+    <text x="52" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#c9d1d9"><tspan fill="#ffd54f">::</tspan> cleaning · EDA · visualisation</text>
+    <line x1="26" y1="152" x2="258" y2="152" stroke="#30363d"/><line x1="26" y1="62" x2="26" y2="152" stroke="#30363d"/>
+    <rect x="38" y="152" width="18" height="0" rx="2" fill="#ffd54f" fill-opacity="0.75"><animate attributeName="height" values="0;0;26;26;0" keyTimes="0;0.05;0.20;0.92;1" dur="5s" repeatCount="indefinite"/><animate attributeName="y" values="152;152;126;126;152" keyTimes="0;0.05;0.20;0.92;1" dur="5s" repeatCount="indefinite"/></rect>
+    <rect x="69" y="152" width="18" height="0" rx="2" fill="#ffd54f" fill-opacity="0.75"><animate attributeName="height" values="0;0;40;40;0" keyTimes="0;0.12;0.27;0.92;1" dur="5s" repeatCount="indefinite"/><animate attributeName="y" values="152;152;112;112;152" keyTimes="0;0.12;0.27;0.92;1" dur="5s" repeatCount="indefinite"/></rect>
+    <rect x="100" y="152" width="18" height="0" rx="2" fill="#ffd54f" fill-opacity="0.75"><animate attributeName="height" values="0;0;34;34;0" keyTimes="0;0.19;0.34;0.92;1" dur="5s" repeatCount="indefinite"/><animate attributeName="y" values="152;152;118;118;152" keyTimes="0;0.19;0.34;0.92;1" dur="5s" repeatCount="indefinite"/></rect>
+    <rect x="131" y="152" width="18" height="0" rx="2" fill="#ffd54f" fill-opacity="0.75"><animate attributeName="height" values="0;0;54;54;0" keyTimes="0;0.26;0.41;0.92;1" dur="5s" repeatCount="indefinite"/><animate attributeName="y" values="152;152;98;98;152" keyTimes="0;0.26;0.41;0.92;1" dur="5s" repeatCount="indefinite"/></rect>
+    <rect x="162" y="152" width="18" height="0" rx="2" fill="#ffd54f" fill-opacity="0.75"><animate attributeName="height" values="0;0;48;48;0" keyTimes="0;0.33;0.48;0.92;1" dur="5s" repeatCount="indefinite"/><animate attributeName="y" values="152;152;104;104;152" keyTimes="0;0.33;0.48;0.92;1" dur="5s" repeatCount="indefinite"/></rect>
+    <rect x="193" y="152" width="18" height="0" rx="2" fill="#ffd54f" fill-opacity="0.75"><animate attributeName="height" values="0;0;68;68;0" keyTimes="0;0.40;0.55;0.92;1" dur="5s" repeatCount="indefinite"/><animate attributeName="y" values="152;152;84;84;152" keyTimes="0;0.40;0.55;0.92;1" dur="5s" repeatCount="indefinite"/></rect>
+    <rect x="224" y="152" width="18" height="0" rx="2" fill="#ffd54f" fill-opacity="0.75"><animate attributeName="height" values="0;0;82;82;0" keyTimes="0;0.47;0.62;0.92;1" dur="5s" repeatCount="indefinite"/><animate attributeName="y" values="152;152;70;70;152" keyTimes="0;0.47;0.62;0.92;1" dur="5s" repeatCount="indefinite"/></rect>
+    <path d="M47 116 L78 102 L109 108 L140 88 L171 94 L202 74 L233 60" fill="none" stroke="#fff3c4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="260" stroke-dashoffset="260" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="260;260;0;0;260" keyTimes="0;0.55;0.8;0.92;1" dur="5s" repeatCount="indefinite"/></path>
+    <text x="36" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#7d8590">clean → explore → insight</text>
+  </g>
+</svg>
